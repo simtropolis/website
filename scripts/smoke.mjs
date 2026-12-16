@@ -19,8 +19,8 @@ const missing = await fetch(new URL('/nonexistent-verification-path', base))
 assert.equal(missing.status, 404, 'missing page should return 404')
 
 const home = await (await fetch(new URL('/', base))).text()
-assert.ok(home.toLowerCase().includes('waitlist'), 'homepage should include waitlist content')
-assert.ok(home.toLowerCase().includes('email'), 'homepage should include email input')
+assert.ok(home.includes('Shopify for Agents'), 'homepage should include headline')
+assert.ok(home.includes('Get Notified'), 'homepage should include CTA')
 
 const sitemap = await (await fetch(new URL('/sitemap.xml', base))).text()
 assert.ok(
