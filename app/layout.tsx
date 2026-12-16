@@ -1,64 +1,37 @@
 import type { Metadata } from 'next'
-import { Instrument_Sans, Instrument_Serif, JetBrains_Mono } from 'next/font/google'
+import { Geist, Geist_Mono } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
-const instrumentSans = Instrument_Sans({
-  subsets: ['latin'],
-  variable: '--font-instrument',
-})
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ['latin'],
-  weight: '400',
-  variable: '--font-instrument-serif',
-})
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  variable: '--font-jetbrains',
-})
-
-const title = 'Sim | Game worlds and creative tools by Simtropolis'
-const description =
-  'Sim is a game-development workspace for world foundation models, bringing scenes, assets, a native workflow graph, model and media tools, code, and review together.'
+const geist = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
+const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://simtropolis.ai'),
-  title,
-  description,
-  alternates: { canonical: '/' },
-  openGraph: {
-    title,
-    description,
-    url: '/',
-    siteName: 'Simtropolis',
-    type: 'website',
-    locale: 'en_GB',
-    images: [
+  title: 'Simtropolis',
+  description: 'Solving customer service at scale',
+  generator: 'Simtropolis.app',
+  icons: {
+    icon: [
       {
-        url: '/images/whale.png',
-        width: 2048,
-        height: 1365,
-        alt: 'Glowing whale artwork for Sim, a game-development workspace with native visual workflows',
+        url: '/favicon.png',
+        type: 'image/png',
       },
     ],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title,
-    description,
-    images: ['/images/whale.png'],
+    apple: '/favicon.png',
   },
 }
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
   return (
     <html lang="en">
-      <body
-        className={`${instrumentSans.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable} font-sans antialiased`}
-      >
+      <body className={`${geist.variable} ${geistMono.variable} font-sans antialiased`}>
         {children}
+        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
-    </html>
+   </html>
   )
 }

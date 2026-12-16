@@ -1,33 +1,61 @@
-import { Navigation } from '@/components/landing/navigation'
-import { HeroSection } from '@/components/landing/hero-section'
-import { FeaturesSection } from '@/components/landing/features-section'
-import { HowItWorksSection } from '@/components/landing/how-it-works-section'
-import { InfrastructureSection } from '@/components/landing/infrastructure-section'
-import { MetricsSection } from '@/components/landing/metrics-section'
-import { IntegrationsSection } from '@/components/landing/integrations-section'
-import { SecuritySection } from '@/components/landing/security-section'
-import { DevelopersSection } from '@/components/landing/developers-section'
-import { TestimonialsSection } from '@/components/landing/testimonials-section'
-import { PricingSection } from '@/components/landing/pricing-section'
-import { CtaSection } from '@/components/landing/cta-section'
-import { FooterSection } from '@/components/landing/footer-section'
+'use client'
+
+import { WaitlistSignup } from './components/waitlist-signup'
+import { Toaster } from 'sonner'
+
+const backgroundStyle = `
+  .bg-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/background.png');
+    background-size: cover;
+    background-position: center;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+  }
+`
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen overflow-x-hidden">
-      <Navigation />
-      <HeroSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <InfrastructureSection />
-      <MetricsSection />
-      <IntegrationsSection />
-      <SecuritySection />
-      <DevelopersSection />
-      <TestimonialsSection />
-      <PricingSection />
-      <CtaSection />
-      <FooterSection />
+    <main className="min-h-screen flex items-center justify-center">
+      <style jsx global>
+        {backgroundStyle}
+      </style>
+      <div className="bg-image"></div>
+      <div className="bg-overlay"></div>
+      <div className="content w-full">
+        <WaitlistSignup />
+      </div>
+      <Toaster
+        toastOptions={{
+          style: {
+            background: 'rgb(23 23 23)',
+            color: 'white',
+            border: '1px solid rgb(63 63 70)',
+          },
+          className: 'rounded-xl',
+          duration: 5000,
+        }}
+      />
     </main>
   )
 }
