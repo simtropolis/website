@@ -32,22 +32,6 @@ export function WaitlistSignup() {
           Build better, more human and interactive customer experiences with agents.
         </p>
 
-        <p className="text-sm sm:text-base mb-4 text-white/80 leading-relaxed">
-          Simtropolis helps businesses build better, more human and interactive customer experiences
-          with agents. We&apos;re building the platform for creating and running agents that
-          businesses can put in front of their customers — handling conversations, guiding people to
-          the right products and services, and making every interaction feel personal rather than
-          scripted.
-        </p>
-
-        <p className="text-sm text-white/70 mb-2">
-          Built for businesses that sell to customers online, across web, mobile app and API.
-        </p>
-
-        <p className="text-sm text-white/60 mb-8">
-          Currently in development, launching 1 January 2027.
-        </p>
-
         <div className="w-full">
           <WaitlistForm onSuccess={handleSuccess} />
         </div>
