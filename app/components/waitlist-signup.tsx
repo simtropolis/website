@@ -101,18 +101,6 @@ export function WaitlistSignup() {
           icon={<LinkedInIcon className="w-6 h-6" />}
         />
       </div>
-
-      <footer className="pt-6 pb-2 text-center text-xs text-white/50 space-y-1">
-        <p>Simtropolis, Manchester, United Kingdom</p>
-        <p>
-          <a
-            href="mailto:ahmad.vegah@simtropolis.ai"
-            className="hover:text-white/80 transition-colors"
-          >
-            ahmad.vegah@simtropolis.ai
-          </a>
-        </p>
-      </footer>
     </div>
   )
 }
