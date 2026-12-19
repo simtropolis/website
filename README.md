@@ -1,8 +1,6 @@
 # Simtropolis website
 
-This repository contains the website for [simtropolis.ai](https://simtropolis.ai), with Sim as Simtropolis's sole product focus. The page presents Sim as a game-development workspace that brings scenes, assets, model inputs, code, and review together with procedural, node-based creative tools, nondestructive composition, animation, and VFX workflows.
-
-The underlying [Made `dev` source](https://github.com/simtropolis/made/tree/dev) includes a Zed-derived editor and an opt-in native workflow graph, execution runtime, model catalog, media output tools, and multiplayer features. [Graphite's feature descriptions](https://graphite.art/features/) inform Sim's creative tool scope; they are not evidence of Graphite code or tools integrated into Sim. Made's product catalog has no enabled Sim target or release. The site offers no Sim installer or download and makes no platform, performance, or shipped model-integration claims. See [VERIFICATION.md](VERIFICATION.md) for the evidence boundary.
+This repository contains the website for [simtropolis.ai](https://simtropolis.ai), with Sim as Simtropolis's sole product focus.
 
 ## Run locally
 

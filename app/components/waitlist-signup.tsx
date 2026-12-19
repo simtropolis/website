@@ -24,12 +24,8 @@ export function WaitlistSignup() {
   return (
     <div className="w-full max-w-xl mx-auto p-8 flex flex-col justify-between min-h-screen">
       <div className="flex-1 flex flex-col justify-center items-center text-center">
-        <p className="text-sm font-semibold tracking-widest uppercase text-white/60 mb-3">
-          Simtropolis
-        </p>
-
         <h2 className="text-4xl sm:text-5xl font-extrabold mb-4 text-white drop-shadow-lg">
-          Shopify for Agents.
+          Solving customer service as scale
         </h2>
 
         <p className="text-lg sm:text-xl mb-6 text-white/90 drop-shadow">
@@ -37,9 +33,9 @@ export function WaitlistSignup() {
         </p>
 
         <p className="text-sm text-white/70 mb-8 leading-relaxed">
-          Simtropolis is building Shopify for Agents for businesses: agents that handle customer
-          conversations and guide people to the right products and services, across web, mobile app
-          and API. Currently in development.
+          Simtropolis is building Shopify for Agents for businesses and consumers that handle
+          customer conversations and guide people to the right products and services, across web,
+          mobile app and API.
         </p>
 
         <div className="w-full">
@@ -96,9 +92,7 @@ export function WaitlistSignup() {
         />
       </div>
 
-      <footer className="pt-4 pb-2 text-center text-xs text-white/40">
-        Simtropolis, Manchester, United Kingdom
-      </footer>
+      <footer className="pt-4 pb-2 text-center text-xs text-white/40">Simtropolis</footer>
     </div>
   )
 }
